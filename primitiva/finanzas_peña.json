@@ -1,0 +1,122 @@
+{
+  "fondo_acumulado_previo": 0.0,
+  "movimientos": [
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 1",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 4.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 2",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 8.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 3",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 12.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 4",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 16.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 5",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 20.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 6",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 24.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "aportacion",
+      "jugador": "Jugador 7",
+      "boleto_id": null,
+      "importe": 4.0,
+      "saldo_resultante": 28.0,
+      "nota": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "premio",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 28.0,
+      "nota": "Premio categoría R"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "reinversion",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 29.0,
+      "nota": "Reinversión automática (premio por debajo del umbral)"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "premio",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 29.0,
+      "nota": "Premio categoría R"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "reinversion",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 30.0,
+      "nota": "Reinversión automática (premio por debajo del umbral)"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "premio",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 30.0,
+      "nota": "Premio categoría R"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "reinversion",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 1.0,
+      "saldo_resultante": 31.0,
+      "nota": "Reinversión automática (premio por debajo del umbral)"
+    }
+  ]
+}

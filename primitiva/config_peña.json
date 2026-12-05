@@ -1,0 +1,82 @@
+{
+  "precio_apuesta": 1.0,
+  "tabla_premios_oficial": {
+    "3": 8,
+    "R": 1
+  },
+  "aportacion_jugador": [
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+  ],
+  "num_boletos": 10,
+  "apuestas_por_boleto": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "num_jugadores": 7,
+  "aportacion_mensual_minima": 28.0,
+  "metodo_generacion": "DISPERSION",
+  "metodo_boleto": {},
+  "metodo_apuesta": {},
+  "modo_estructurado": true,
+  "n_pool": 25,
+  "garantia": 4,
+  "modo_pool": "aleatorio",
+  "pool_manual": [],
+  "umbral_enumeracion": 50000,
+  "num_candidatos_muestreo": 300,
+  "semilla_pool": null,
+  "filtros": {
+    "paridad": {
+      "activo": true,
+      "min_pares": 1,
+      "max_pares": 5
+    },
+    "consecutivos": {
+      "activo": true,
+      "max_consecutivos": 3
+    },
+    "decenas": {
+      "activo": true,
+      "max_por_decena": 3
+    },
+    "suma": {
+      "activo": true,
+      "media": 150.0,
+      "desviacion": 32.79,
+      "k_sigma": 1.5
+    },
+    "alto_bajo": {
+      "activo": true,
+      "punto_corte": 24,
+      "min_por_lado": 1
+    },
+    "terminaciones": {
+      "activo": true,
+      "max_misma_terminacion": 2
+    }
+  },
+  "ruta_estado_ciclico": "estado_ciclico.json",
+  "reserva_seguridad_porcentaje": 0.1,
+  "modo_insuficiencia": "aplazar",
+  "premio_pequeno_umbral": 5.0,
+  "politica_reparto_premios_grandes": {
+    "pct_reparto": 0.5,
+    "pct_reinversion": 0.5,
+    "confirmacion_manual": true
+  },
+  "ruta_finanzas": "finanzas_peña.json"
+}
