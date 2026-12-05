@@ -70,7 +70,7 @@
     }
   },
   "ruta_estado_ciclico": "estado_ciclico.json",
-  "reserva_seguridad_porcentaje": 0.1,
+  "reserva_seguridad_porcentaje": 0.0,
   "modo_insuficiencia": "aplazar",
   "premio_pequeno_umbral": 5.0,
   "politica_reparto_premios_grandes": {

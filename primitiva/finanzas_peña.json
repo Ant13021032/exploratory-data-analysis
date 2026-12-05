@@ -123,9 +123,9 @@
       "tipo": "gasto",
       "jugador": null,
       "boleto_id": null,
-      "importe": 28.0,
-      "saldo_resultante": 3.0,
-      "nota": "Compra de 28 apuestas (DISPERSION) - sorteo 2026-12-10"
+      "importe": 31.0,
+      "saldo_resultante": 0.0,
+      "nota": "Compra de 31 apuestas (DISPERSION) - sorteo 2026-12-10"
     }
   ]
 }
