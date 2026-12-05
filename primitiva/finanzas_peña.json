@@ -117,6 +117,15 @@
       "importe": 1.0,
       "saldo_resultante": 31.0,
       "nota": "Reinversión automática (premio por debajo del umbral)"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "gasto",
+      "jugador": null,
+      "boleto_id": null,
+      "importe": 28.0,
+      "saldo_resultante": 3.0,
+      "nota": "Compra de 28 apuestas (DISPERSION) - sorteo 2026-12-10"
     }
   ]
 }
